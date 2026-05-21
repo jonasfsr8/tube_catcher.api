@@ -1,0 +1,6 @@
+@tube_catcher.host_HostAddress = http://localhost:5277
+
+GET {{tube_catcher.host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="tube_catcher.core/tube_catcher.core.csproj" />
+  <Project Path="tube_catcher.host/tube_catcher.host.csproj" />
+  <Project Path="tube_catcher.module/tube_catcher.module.csproj" />
+  <Project Path="tube_catcher.root/tube_catcher.root.csproj" />
+</Solution>
