@@ -30,3 +30,10 @@ API desenvolvida em ASP.NET Core Web API responsável por:
 
 ```text
 Frontend -> API -> RabbitMQ -> Consumer -> Download Service
+```
+
+---
+
+ 👨‍💻 Author
+
+Project created only for learning purposes.
