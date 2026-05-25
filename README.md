@@ -34,6 +34,6 @@ Frontend -> API -> RabbitMQ -> Consumer -> Download Service
 
 ---
 
- 👨‍💻 Author
+## 👨‍💻 Author
 
 Project created only for learning purposes.
